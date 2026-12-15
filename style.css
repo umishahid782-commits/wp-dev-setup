@@ -1,0 +1,29 @@
+/*
+ Theme Name:   Astra Child
+ Theme URI:    https://github.com/umishahid782-commits/wp-dev-setup
+ Description:  Child theme of Astra with custom enqueued styles, hooks and a custom user role.
+ Author:       Umaima Shahid
+ Template:     astra
+ Version:      1.0.0
+ Text Domain:  astra-child
+*/
+
+.aima-notice-bar {
+    background: #1f2937;
+    color: #ffffff;
+    text-align: center;
+    padding: 8px 12px;
+    font-size: 14px;
+}
+
+.aima-footer-credit {
+    text-align: center;
+    padding: 12px;
+    font-size: 13px;
+    color: #4b5563;
+}
+
+body.aima-child .entry-title {
+    border-left: 4px solid #2563eb;
+    padding-left: 10px;
+}
