@@ -1,0 +1,14 @@
+# WordPress core and uploads are not committed
+/wp-admin/
+/wp-includes/
+/wp-*.php
+/index.php
+/xmlrpc.php
+wp-config.php
+wp-content/uploads/
+wp-content/upgrade/
+wp-content/cache/
+wp-content/plugins/
+wp-content/themes/astra/
+*.log
+.DS_Store
